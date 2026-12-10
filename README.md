@@ -1,10 +1,9 @@
 # Movie Collection
 
 **Live site:** Add your Render URL after deployment.  
-**Built by:** Student, CIS 4720
+**Built by:** Diego Gonzalez, CIS 4720
 
-Movie Collection is a small movie catalog for keeping track of movie titles, directors, genres, release years, runtimes, and personal watch history. A visitor can browse and search the collection, view details and watch records, see a genre report, and add a movie.
-
+Movie Collection is a small movie catalog for keeping track of movie titles, directors, genres, release sdates, runtimes, and watch history.
 **Database design**
 
 ![Movie Collection ER diagram](erd.png)
